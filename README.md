@@ -1,49 +1,68 @@
 # Okul Bahçesi
 
-Eğitimden Eşitliğe: Yapay Zekâ hackathonu için geliştirilen, okul öncesinden ortaokula uzanan etkileşimli öğrenme uygulaması. Öğrenciler evdeki malzemelerle yapabilecekleri deneyleri bulabilir, yazı çalışabilir ve dersleri çevrimdışı inceleyebilir.
+**El feneri olmayan bir öğrenci gölge deneyini nasıl yapabilir?** Okul Bahçesi’nde öğrenci masa lambası, karton ve duvarı seçtiğinde Deney Masası ona bu malzemelerle uygulayabileceği bir deney önerir. Öğrenci önce tahminini yazar, ardından kartonu lambaya yaklaştırarak gölgenin nasıl değiştiğini gözlemler.
 
-## VS Code ile çalıştırma
+Okul Bahçesi, okul öncesinden ortaokula kadar çocukların ders materyallerine ve bireysel desteğe erişimini kolaylaştırmayı amaçlayan bir web uygulamasıdır. Özellikle internet bağlantısı sınırlı olan ve deney araçlarına ulaşmakta zorlanan öğrencileri hedefler.
 
-Klasörü VS Code ile açın. `index.html`, `style.css` ve `app.js` aynı dizinde kalmalıdır. İsteğe bağlı sohbet sunucusu Python 3 ile çalışır.
+![Okul Bahçesi ana menüsündeki beş etkinlik alanı](ana-menu.png)
 
-## Başlangıç
+## Öğrenme Alanları
 
-`index.html` dosyasını Chrome'da aç. Beş resimli karttan birini seç. Okul öncesindeki simgeler nokta birleştirme, boyama, eşleştirme, örüntü ve çimlenme etkinliklerini açar. Ortaokulda sınıf, ders ve konu sırasıyla ilerle. Laboratuvarda önce malzemelerini seç. Sağ alttaki Pofik simgesi sohbeti açar.
+| Bölüm | Öğrenci ne yapar? |
+| --- | --- |
+| Okul Öncesi | Noktaları birleştirir, resimleri boyar, eşleri bulur ve örüntüleri tamamlar. |
+| İlkokul | POFİK’in çizimini izler, büyük ve küçük harfleri yan yana çalışır. Ekrandaki harflerle sözcük oluşturur veya kendi yazısını yazar. |
+| Ortaokul | 5, 6, 7 veya 8. sınıfı seçer. Matematik, Türkçe, fen bilimleri, sosyal bilgiler ve İngilizce konularını örneklerle çalışır. Doğa Sineması’nda kısa animasyonlar izler. |
+| Laboratuvar | Eldeki malzemelerle deney planlar. Sanal sarkaçta ölçümlerini karşılaştırır ve çalışma kâğıdını PDF olarak indirir. |
+| Oyunlar | Matematik ve dil etkinliklerinde öğrendiklerini oyunlarla pekiştirir. |
 
-İlk etkinliği açtıktan sonra ana sayfada Kaldığım yerden devam et görünür. Son etkinlik ve günlük üç görev aynı tarayıcıda saklanır. Ortak bilgisayarda aynı tarayıcı profilini kullanan öğrenciler bu bilgileri paylaşır. Tarayıcı verilerini silmek ilerlemeyi kaldırır.
+| Parça Parça Boyama | POFİK ile Harf Çizimi |
+| --- | --- |
+| ![Renk paletiyle boyanmış oyuncak ayı](boyama.png) | ![POFİK büyük A ve küçük a harflerinin çizimini gösteriyor](harfler.png) |
 
-## Pofik ile sohbet
+## Deney Masası Nasıl Çalışır?
 
-Sohbet alanında **Sohbeti etkinleştir** düğmesine bas. Chrome'un cihazdaki dil modeli kullanılabiliyorsa Pofik bu modele bağlanır. Chrome, desteklenen cihazlarda modeli ilk kullanımda indirebilir.
+1. Öğrenci elindeki malzemeleri işaretler.
+2. Uygulama, seçimi her deney için önceden tanımlanmış malzeme listeleriyle karşılaştırır. Tüm gereksinimleri karşılanan deneyleri gösterir.
+3. Eksik malzeme varsa kayıtlı alternatifleri ve tek bir ek malzemeyle yapılabilecek deneyleri listeler.
+4. Öğrenci bir deney seçer, yönergeleri izler ve gözlemini tahminiyle karşılaştırır.
 
-Ollama veya OpenAI API ile kullanmak için terminalde şu komutu çalıştır:
+Bu eşleştirme tarayıcıda çalışır ve dil modeli gerektirmez.
 
-```powershell
-python bahce_sunucu.py
-```
+![Masa lambası, duvar ve karton seçildiğinde önerilen ışık ve gölge deneyi](deney-masasi.png)
 
-Sunucu yalnızca bu bilgisayardaki `127.0.0.1:8766` adresini dinler. Ollama açıksa kurulu bir metin modeli kullanır. `OLLAMA_MODEL` ortam değişkeniyle belirli bir modeli seçebilirsin. OpenAI kullanacaksan aşağıdaki komut anahtarı ekranda göstermeden sorar ve sadece sunucu çalışırken bellekte tutar. Yerel Ollama modeli varsa sunucu önce onu kullanır.
+## Yazılım Mimarisi
 
-```powershell
-python bahce_sunucu.py --api-key-prompt
-```
+Uygulamanın temel işlevleri tarayıcıda çalışır. Dersler, oyunlar ve deneyler için sunucuya istek gönderilmez. POFİK, cihazda uygun bir model varsa doğrudan tarayıcıdan yanıt üretebilir. Diğer model seçenekleri için yerel bir Python sunucusu devreye girer.
 
-Pofik'e gönderilen mesaj ve oyun durumu seçilen dil modeline iletilir. Tarayıcıdaki model seçeneğinde bu işlem cihazda gerçekleşir. Öğrencilerle kullanmadan önce model yanıtlarını ve okulunuzun veri paylaşımı tercihlerini gözden geçirin.
+| Bileşen | Teknoloji | Görevi |
+| --- | --- | --- |
+| Arayüz | HTML5 ve CSS | Etkinlik kartlarını, çalışma alanlarını ve farklı ekran boyutlarına uyum sağlayan düzeni tanımlar. |
+| Uygulama mantığı | JavaScript, DOM ve Canvas | Kullanıcı etkileşimlerini işler, çizimleri değerlendirir ve deneyleri simüle eder. |
+| Yerel kayıt | Web Storage API (`localStorage`) | Son etkinliği, günlük görevleri ve boyamaları aynı tarayıcı profilinde saklar. |
+| Görüntü ve ses | WebM, Web Audio API ve Web Speech API | Animasyonları oynatır, müziği üretir ve cihazdaki uygun sesle metinleri okur. |
+| İsteğe bağlı sunucu | Python 3, `http.server` ve `urllib` | Yerel HTTP isteklerini işler ve model servisleriyle iletişimi yönetir. |
 
+### Çizim ve Simülasyon
 
-Günlük görevler, son etkinlik ve boyamalar bu tarayıcıda yerel olarak saklanır. Deney Verisi Atölyesi örnek ölçümler kullanır. Oyunları ve basılı kartları kullanmak için model bağlantısı gerekmez.
+**Harf çizimi.** JavaScript, öğrencinin çizdiği izi kılavuz çizgiyle karşılaştırır. Büyük ve küçük harfleri ayrı ayrı değerlendirir. Geri bildirim, serbest el yazısını okumak yerine çizimin şablona ne kadar yaklaştığını gösterir.
 
-Fen Laboratuvarı ideal sarkaç modelini kullanır. İp uzunluğu ve kütle seçebilir, ölçümleri karşılaştırabilir ve çalışma kâğıdını ölçüm tablosuyla birlikte PDF olarak indirebilirsin. PDF, tarayıcıda Türkçe karakterler korunarak oluşturulur. Seçilebilir metin gerektiren PDF'ler için Yazdır seçeneği de bulunur.
+**Sarkaç.** Uygulama, küçük açılarda ideal bir sarkacın periyodunu `T = 2π√(L/g)` bağıntısıyla hesaplar. Burada `L` metre cinsinden ip uzunluğu, `g` ise 9,81 m/s² olarak alınan yer çekimi ivmesidir. Öğrenci aynı uzunlukta farklı kütleleri deneyerek modelde periyodun değişmediğini görebilir.
 
-Dersler bölümünde 20 sınıf-ders birleşimi ve 151 özgün kısa konu anlatımı bulunur. 5–7. sınıflarda 2026–2027 Maarif Modeli, 8. sınıfta uygulanmakta olan önceki program esas alınmıştır. Konu sayfalarında açık MEB/MEBİ bağlantıları yer alır. Bunlar tam ders kitabı veya kazanım başına kapsamlı ders değildir. Oyunlar ayrı menüdedir. Arka plan müziği isteğe bağlıdır ve cihazda ses sentezler.
+### POFİK Nasıl Yanıt Üretir?
 
-İlkokul yazı çalışmalarında çizgi, harf, sözcük ve paragraf etkinlikleri vardır. Ortaokulda 151 konu kartının her birinde adım adım anlatım, örnek veya uygulama ve sık karıştırılan nokta bulunur. Laboratuvar, malzeme seçimine göre önceden hazırlanmış deney varyantlarını filtreler. Bu uygulamada deneyin sonucu fiziksel denemeden gelir.
+Öğrenci “İpi uzatınca ne değişir?” diye sorduğunda uygulama, soruyla birlikte o anki etkinlik bilgilerini de modele iletir. Böylece model, açıklamasını öğrencinin üzerinde çalıştığı deneye göre oluşturabilir.
 
-Yazı atölyesinde rehber çizgiler, Türk alfabesinin büyük harfleri, sözcük bankası ve resimli yazma konuları bulunur. Çizim geri bildirimi şablon yakınlığına dayanır; el yazısını bağımsız olarak tanımaz. Kesir dersi, yeni boyama çizimleri ve gölge deneyi eklenmiştir.
+- **Cihazdaki model** desteklenen tarayıcılarda `LanguageModel` API’si üzerinden çalışır. İlk kullanımda modelin indirilmesi gerekebilir.
+- **Yerel sunucu** `/api/status` üzerinden kullanılabilir modeli bildirir. `/api/chat` isteklerinde önce uygun bir Ollama modeli arar. Uygun model yoksa ve API anahtarı tanımlanmışsa OpenAI hizmetini kullanır.
+- **Sesli yanıt** için öğrenci “Dinle” seçeneğini kullanabilir veya otomatik okumayı açabilir. İsteğe bağlı bulut seslendirmesi `/api/voice` üzerinden çalışır.
 
-Her büyük harfin yanında Türkçeye göre eşlenmiş küçük harf bulunur. Çizimler rehbere uyum açısından iki ayrı bölümde kontrol edilir. Bahçe Sonatı özgün bir klasik piyano melodisidir ve uygulamanın kendi ses ayarıyla açılıp kapanabilir.
+### Çevrim Dışı Kullanım ve Gizlilik
 
-## Sesli yanıtlar
-Dinle düğmesi tek yanıtı okur. Otomatik oku açıkken Pofik yeni yanıtları seslendirir. Durdur ile okumayı kesebilirsiniz.
-Doğrudan açılan HTML, tarayıcıdaki Türkçe sesleri kullanır. Kadın sesine öncelik verir.
-Yumuşak kadın sesiyle yapay zekâ seslendirmesi için paketi çıkarın ve klasörde `python bahce_sunucu.py --api-key-prompt --cloud-voice` çalıştırın. Bu durumda okunacak metin OpenAI’a gönderilir. İnternet ve ücretli API erişimi gerekir.
+Uygulama dosyaları cihazda bulunduğunda temel etkinlikler çevrim dışı kullanılabilir. Harici bağlantılar ve bulut hizmetleri internet gerektirir. OpenAI seçildiğinde sohbet içeriği ve etkinlik bilgileri, bulut seslendirmesi açıldığında ise okunacak metin ilgili hizmete gönderilir.
+
+Aynı tarayıcı profilini kullanan öğrenciler kayıtlı ilerlemeyi paylaşır. Tarayıcının site verileri silinirse bu kayıtlar da silinir.
+
+## Depo Kapsamı
+
+Bu belgedeki ekran görüntüleri ve mimari açıklamalar tam uygulamaya aittir. Bu depoda [JavaScript kaynak kodu](app.js) ve dört ekran görüntüsü bulunur. Arayüz dosyaları (`index.html`, `style.css`), Python sunucusu (`bahce_sunucu.py`) ve WebM videoları bu sürümde yer almadığı için depo tek başına çalıştırılamaz.
