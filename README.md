@@ -6,6 +6,12 @@ Okul Bahçesi, okul öncesinden ortaokula kadar çocukların ders materyallerine
 
 ![Okul Bahçesi ana menüsündeki beş etkinlik alanı](ana-menu.png)
 
+## Çalıştırma
+
+1. Depoyu ZIP olarak indirip aç veya klonla. Dosyaları aynı klasörde tut.
+2. Temel etkinlikleri denemek için `index.html` dosyasını güncel bir tarayıcıda aç.
+3. POFİK’in yerel sunucu seçeneğini kullanmak için Python 3 ile `python bahce_sunucu.py` komutunu çalıştır. Uygulama tarayıcıda açılır. Ollama veya yapılandırılmış OpenAI API erişimi varsa sohbet sunucu üzerinden çalışabilir; model olmadan temel etkinlikler çalışmaya devam eder. API anahtarını depoya veya tarayıcı koduna ekleme.
+
 ## Öğrenme Alanları
 
 | Bölüm | Öğrenci ne yapar? |
@@ -62,7 +68,3 @@ Uygulamanın temel işlevleri tarayıcıda çalışır. Dersler, oyunlar ve dene
 Uygulama dosyaları cihazda bulunduğunda temel etkinlikler çevrim dışı kullanılabilir. Harici bağlantılar ve bulut hizmetleri internet gerektirir. OpenAI seçildiğinde sohbet içeriği ve etkinlik bilgileri, bulut seslendirmesi açıldığında ise okunacak metin ilgili hizmete gönderilir.
 
 Aynı tarayıcı profilini kullanan öğrenciler kayıtlı ilerlemeyi paylaşır. Tarayıcının site verileri silinirse bu kayıtlar da silinir.
-
-## Depo Kapsamı
-
-Bu belgedeki ekran görüntüleri ve mimari açıklamalar tam uygulamaya aittir. Bu depoda [JavaScript kaynak kodu](app.js) ve dört ekran görüntüsü bulunur. Arayüz dosyaları (`index.html`, `style.css`), Python sunucusu (`bahce_sunucu.py`) ve WebM videoları bu sürümde yer almadığı için depo tek başına çalıştırılamaz.

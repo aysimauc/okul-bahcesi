@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yardımcı Arkadaşım: POFİK · Okul Bahçesi</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header class="header"><div class="brand"><span aria-hidden="true" class="brand-icon">✿</span>Yardımcı Arkadaşım: POFİK</div></header><p role="status" id="audioNotice"></p>
+<section class="banner workspace-hero"><div><span class="eyebrow">ETKİLEŞİMLİ ÖĞRENME ATÖLYESİ</span><h1 class="rainbow-title" aria-label="Okul Bahçesi"><span aria-hidden="true" style="--letter:#0759b6">O</span><span aria-hidden="true" style="--letter:#b50458">k</span><span aria-hidden="true" style="--letter:#006738">u</span><span aria-hidden="true" style="--letter:#8b4b00">l</span> <span aria-hidden="true" style="--letter:#7435b5">B</span><span aria-hidden="true" style="--letter:#9a3808">a</span><span aria-hidden="true" style="--letter:#004fa2">h</span><span aria-hidden="true" style="--letter:#ab1f38">ç</span><span aria-hidden="true" style="--letter:#006b61">e</span><span aria-hidden="true" style="--letter:#664700">s</span><span aria-hidden="true" style="--letter:#78379a">i</span></h1><p>Bugün ne keşfetmek istersin?</p></div></section>
+<div class="shelf-bar"><nav aria-label="Bölümler"><button data-jump="home">⌂ Ana sayfa</button><button data-jump="early">Okul öncesi</button><button type="button" id="showPrimary" data-jump="primary" aria-pressed="false">İlkokul</button><button type="button" id="showStudy" data-jump="study" aria-pressed="true">Ortaokul</button><button type="button" id="showPlanner" data-jump="planner" aria-pressed="false">Laboratuvar</button><button type="button" id="showGames" data-jump="games" aria-pressed="false">Oyunlar</button></nav><div class="music-panel"><button type="button" class="button light" id="soundtrack" aria-pressed="false">♫ Bahçe Sonatı</button><label class="music-volume">Ses <input id="musicVolume" type="range" min="0" max="100" value="60" aria-label="Bahçe müziği ses düzeyi"></label></div></div>
+<main class="layout"><section id="welcome" hidden>
+<div class="gardenCards">
+<button data-jump="early" style="--wash:#ffd1e2;--edge:#ec79a2">
+<svg viewBox="0 0 200 122"><ellipse cx="101" cy="108" rx="77" ry="8" fill="#ed97ba" stroke="none"/><g fill="#e79947"><circle cx="62" cy="32" r="22"/><circle cx="140" cy="32" r="22"/><rect x="48" y="18" width="106" height="88" rx="43"/></g><ellipse fill="#fff0bf" cx="101" cy="77" rx="29" ry="21"/><path d="M87 80q7 12 14 0 7 12 14 0M101 72v8" fill="none"/><g fill="#233955"><circle cx="81" cy="53" r="4"/><circle cx="121" cy="53" r="4"/><ellipse cx="101" cy="69" rx="7" ry="4"/></g><g fill="#ff9091" stroke="none"><circle cx="68" cy="66" r="7"/><circle cx="134" cy="66" r="7"/></g><path fill="#fff" d="M15 67h31v39H15zM154 65h33v41h-33z"/><path fill="#ffbf24" d="M30 72l4 8 8 1-6 6 2 10-8-5-8 5 2-10-6-6 8-1z"/><circle fill="#38c9ad" cx="171" cy="85" r="10"/></svg>
+<strong>Okul öncesi</strong><span>Çiz, boya, eşleştir</span></button>
+<button data-jump="primary" style="--wash:#c6e7ff;--edge:#6cb9ee">
+<svg viewBox="0 0 200 122"><ellipse fill="#85c9f4" cx="103" cy="107" rx="78" ry="9" stroke="none"/><g transform="rotate(-8 90 60)"><rect fill="#4184ec" x="42" y="10" rx="8" width="93" height="97"/><rect fill="#fffdee" x="51" y="10" width="80" height="92" rx="7"/><path d="M64 80h53M64 89h53M67 64l13-32 13 32M71 54h18M112 44v20" fill="none"/><ellipse cx="104" cy="54" rx="8" ry="10" fill="none"/></g><g transform="rotate(28 149 58)"><path fill="#ffcb34" d="M139 18h22v72l-11 19-11-19z"/><rect fill="#ff7292" x="139" y="9" width="22" height="16" rx="4"/><path d="M150 34v45M139 90h22M147 103h6"/></g></svg>
+<strong>İlkokul</strong><span>Çiz, dinle, yaz</span></button>
+<button data-jump="study" style="--wash:#c7f5cd;--edge:#5aca8d">
+<svg viewBox="0 0 200 122"><ellipse fill="#85daa8" cx="102" cy="107" rx="80" ry="9" stroke="none"/><rect fill="#ffb038" x="37" y="84" width="127" height="21" rx="7"/><rect fill="#ff7896" x="28" y="62" width="126" height="22" rx="7"/><path d="M56 94h107M29 73h98" stroke="white" stroke-width="8"/><path fill="#fff9dc" d="M48 15q33-6 57 11 22-18 58-11v45q-34-7-58 4-25-11-57-4z"/><path fill="none" d="M105 26v38M63 28l25 5M63 40l25 5M120 33l25-5M120 45l25-5"/><path d="M139 15v27l7-6 7 4V14z" fill="#4289ec"/></svg>
+<strong>Ortaokul</strong><span>5, 6, 7 ve 8. sınıf dersleri</span></button>
+<button data-jump="planner" style="--wash:#ffdf71;--edge:#efa936">
+<svg viewBox="0 0 200 122"><ellipse fill="#f5b448" cx="100" cy="108" rx="77" ry="9" stroke="none"/><path fill="#fffdf7" d="M62 15h35v35l32 45q5 11-9 11H39q-13 0-8-11l31-45z"/><path fill="#36cdc0" d="M55 65q16-9 33 0t19 0l21 30q6 11-9 11H39q-13 0-8-11z"/><path fill="#fff" d="M135 27h26v65a13 13 0 0 1-26 0z"/><path fill="#bd8df5" d="M135 53h26v39a13 13 0 0 1-26 0z"/><path d="M56 15h47m26 12h38" stroke-width="7"/><g fill="white"><circle cx="64" cy="86" r="6"/><circle cx="90" cy="76" r="4"/><circle cx="117" cy="34" r="6"/><circle cx="127" cy="12" r="4"/></g></svg>
+<strong>Laboratuvar</strong><span>Elindeki malzemelerle deney yap</span></button>
+<button data-jump="games" style="--wash:#ded0ff;--edge:#a894ef">
+<svg viewBox="0 0 200 122"><ellipse cx="101" cy="108" rx="82" ry="8" fill="#baa4ea" stroke="none"/><path fill="#fff" d="M100 36c-3-23 28-8 23-29M62 32h76q22 0 27 22l10 39q4 24-17 15l-25-21H67l-25 21q-21 9-17-15l10-39q5-22 27-22z"/><path fill="#4c96ed" d="M53 43h13v12h12v13H66v12H53V68H41V55h12z"/><circle fill="#ff6386" cx="145" cy="53" r="9"/><circle fill="#ffcf34" cx="125" cy="69" r="9"/><path d="M96 66h8"/></svg>
+<strong>Oyunlar</strong><span>Matematik, dil ve düşünme oyunları</span></button>
+</div></section>
+<section id="stepsView" hidden><div id="crumbs"></div><h2 id="stepName" tabindex="-1"></h2><div class="bioShelf" id="bioShelf" hidden></div><div id="filmGallery" hidden></div><div id="stepChoices"></div></section>
+<nav id="littleRail" hidden aria-label="Okul öncesi etkinlikler"></nav>
+<section id="dots" hidden><div id="dotChoices"></div><div class="dotControls"><button id="dotHear"></button><button id="dotDemo">▶ Pofik göstersin</button><button id="dotReset" aria-label="Baştan çiz">↻</button></div><h2 id="dotName"></h2><div id="dotsStage"><svg id="dotsMap" viewBox="0 0 480 320" aria-hidden="true"></svg><div id="dotButtons"></div></div><p id="dotHint" role="status"></p><button class="button action" id="dotNext" hidden>Sonraki resim →</button></section><section id="pairs" hidden><button class="earPlay" id="hearPairs"></button><h2>Eşini bul</h2><div id="pairGrid"></div><p id="pairNote" role="status"></p><button class="button action" id="shufflePairs" aria-label="Tekrar oyna">↻</button></section>
+<aside class="course-rail" id="primaryRail" hidden aria-label="Yazı çalışmaları"><div class="course-nav">
+<h2>Yazı çalışmaları</h2><nav class="writing-modes" aria-label="Yazı etkinlikleri">
+<button type="button" data-writing="line">Çizgi çalışması <small>Yazıya başlangıç</small></button>
+<button type="button" data-writing="letter">Harf çizme <small>Yazıya başlangıç</small></button>
+<button type="button" data-writing="word">Sözcük yazma <small>Okuma ve yazma</small></button>
+<button type="button" data-writing="sentence">Cümle ve paragraf <small>Yazılı anlatım</small></button>
+</nav></div></aside>
+<aside class="course-rail" aria-label="Ortaokul sınıfları ve dersleri" id="courseRail">
+<div class="course-nav"><h2>Sınıf seç</h2><div class="grades" role="group" aria-label="Ortaokul sınıfı"><button data-grade="5" type="button">5. sınıf</button><button data-grade="6" type="button">6. sınıf</button><button data-grade="7" type="button">7. sınıf</button><button data-grade="8" type="button">8. sınıf</button></div>
+<h2 id="subjectHeading">Dersler</h2><nav id="courseSubjects" aria-labelledby="subjectHeading"></nav></div></aside>
+<aside class="left-rail" id="gamesRail" aria-label="Çalışma menüsü"><div id="gamesList"></div><button class="mobile-menu" type="button" id="mobileMenu" aria-expanded="false" aria-controls="pageNav">Çalışmaları göster</button><nav id="pageNav" class="page-nav" aria-label="Beceri alanları ve çalışmalar"><h2>Çalışmalar</h2>
+<div class="menu-group" data-color="science"><button type="button" class="area-link" data-area="science" aria-expanded="false" aria-controls="menu-science"><span class="area-number" aria-hidden="true">01</span><span>Deney ve gözlem</span><span class="area-chevron" aria-hidden="true">›</span></button>
+<div id="menu-science" class="area-pages" role="group" aria-label="Deney ve gözlem"><button class="world page-link" type="button" data-world="planner" aria-pressed="false">Deney Masası</button>
+<button class="world page-link" type="button" data-world="pendulum" aria-pressed="false">Fen Laboratuvarı</button>
+<button class="world page-link" type="button" data-world="bridge" aria-pressed="false">Kâğıt Köprü Testi</button>
+<button class="world page-link" type="button" data-world="nature" aria-pressed="false">Çimlenme Gözlemi</button>
+</div></div>
+<div class="menu-group" data-color="data"><button type="button" class="area-link" data-area="data" aria-expanded="false" aria-controls="menu-data"><span class="area-number" aria-hidden="true">02</span><span>Matematik ve veri</span><span class="area-chevron" aria-hidden="true">›</span></button>
+<div id="menu-data" class="area-pages" role="group" aria-label="Matematik ve veri">
+<button class="world page-link" type="button" data-world="lab" aria-pressed="false">Deney Verisi Atölyesi</button>
+<button class="world page-link" type="button" data-world="math" aria-pressed="false">Kesir Modelleme</button>
+</div></div>
+<div class="menu-group" data-color="language"><button type="button" class="area-link" data-area="language" aria-expanded="false" aria-controls="menu-language"><span class="area-number" aria-hidden="true">03</span><span>Dil ve anlatım</span><span class="area-chevron" aria-hidden="true">›</span></button>
+<div id="menu-language" class="area-pages" role="group" aria-label="Dil ve anlatım">
+<button class="world page-link" type="button" data-world="words" aria-pressed="false">Sözcük ve Anlam</button>
+</div></div>
+<div class="menu-group" data-color="design"><button type="button" class="area-link" data-area="design" aria-expanded="false" aria-controls="menu-design"><span class="area-number" aria-hidden="true">04</span><span>Görsel düşünme</span><span class="area-chevron" aria-hidden="true">›</span></button>
+<div id="menu-design" class="area-pages" role="group" aria-label="Görsel düşünme">
+<button class="world page-link" type="button" data-world="color" aria-pressed="false">Renkli Defter</button>
+<button class="world page-link" type="button" data-world="pattern" aria-pressed="false">Örüntü Kurma</button>
+</div></div>
+</nav></aside>
+<section class="course-board writing-board" id="primaryBoard" hidden aria-labelledby="writingTitle">
+<header class="course-header"><div><span class="eyebrow">İLKOKUL · YAZMA BECERİLERİ</span><h2 id="writingTitle">Çizgi çalışması</h2><p id="writingIntro"></p></div><button class="button ghost" type="button" id="writingPrint">Çalışma kâğıdı</button></header>
+<div class="writing-main">
+<div id="traceActivity"><div class="writing-tabs" id="traceChoices" aria-label="Çizilecek şekil"></div>
+<div id="coach"><button id="coachShow" type="button" aria-pressed="false"><span id="coachName">Pofik göstersin</span></button><button id="coachSpeak" type="button" aria-label="Yönergeyi veya sonucu dinle">🔊 Dinle</button></div><div class="trace-labels" id="traceLabels" hidden><span id="bigTraceLabel"></span><span id="smallTraceLabel"></span></div><div class="guideBox"><canvas id="writingCanvas" width="780" height="320" role="img" aria-label="Kesik çizgilerle işaretlenmiş yazı alıştırması"></canvas><div hidden id="guideLayer" aria-hidden="true"></div></div>
+<div class="writing-tools"><button class="button light" type="button" id="undoWriting">↶ Geri al</button><button class="button ghost" type="button" id="clearWriting">⟳ Yeni deneme</button><button class="button action" type="button" id="checkWriting">✓ Kontrol et</button></div>
+<p id="traceResult" role="status"></p><p id="caseFeedback" class="caption" aria-live="polite"></p></div>
+<div id="textActivity" hidden><div class="writing-tabs"><button class="button light" id="prevWriting" type="button">‹ Önceki</button><span id="writingCounter" role="status"></span><button class="button light" id="nextWriting" type="button">Sonraki ›</button></div><div id="writingScene" class="writing-scene" hidden></div><p id="writePrompt"></p><p id="writeExample" class="lesson-example"></p>
+<button type="button" id="textListen"></button>
+<div id="wordEntry"><div id="wordModes"><button data-entry="tiles">Harfleri seç</button><button data-entry="pen">✎ Kendin yaz</button><button data-entry="keys">⌨ Klavye</button></div>
+<div id="wordBoxes" aria-live="polite"></div>
+<div id="wordTiles"><div id="alphabet" aria-label="Türk alfabesi"></div><div class="writing-tools"><button class="button light" id="eraseLetter">⌫ Son harfi sil</button><button class="button ghost" id="eraseWord">Temizle</button></div></div>
+<div id="wordDraw"><div id="penArea"><div class="wordFrame"><canvas id="wordCanvas" width="440" height="270" aria-label="Sıradaki harfi çiz"></canvas></div><div class="writing-tools"><button id="penClear" class="button light">↻ Yeniden çiz</button><button id="penCheck" class="button action">✓ Kontrol et</button></div></div><button class="button action" id="penNext">Sonraki sözcük →</button></div></div>
+<div id="standardWrite"><label for="writingText">Buraya yaz</label><textarea id="writingText" rows="4" maxlength="700"></textarea></div>
+<div class="writing-tools"><button class="button action" type="button" id="checkText">Yazımı kontrol et</button></div><p id="textResult" role="status"></p></div>
+</div></section>
+<section class="course-board" id="courseBoard" aria-labelledby="courseTitle">
+<div class="bioShelf" id="bioCourse" hidden></div><nav id="schoolTrail" aria-label="Ders seçimi"></nav><header class="course-header"><div><span class="eyebrow" id="courseGrade"></span><h2 id="courseTitle" tabindex="-1"></h2><p id="courseScheme"></p></div><button type="button" class="button ghost" id="coursePdf">Konu PDF’si</button></header>
+<div class="course-content"><label class="search-lessons" for="topicFilter">Konularda ara <input type="search" id="topicFilter" placeholder="Örn. kesir, elektrik, öykü"></label><div class="course-columns">
+<nav class="topic-list" id="courseTopics" aria-label="Konu listesi"></nav>
+<article class="lesson" id="topicDetails"><span class="lesson-type">KONU ANLATIMI</span><h3 id="topicTitle"></h3><p id="topicNote"></p><div id="lessonSteps" class="lesson-steps" hidden><h4>Konuyu adım adım öğren</h4><ol id="lessonStepsList"></ol></div>
+<div class="lesson-example"><strong>Örnek ve uygulama</strong><p id="topicExample"></p></div>
+<div id="lessonMisconception" class="lesson-misconception" hidden><h4>Sık karıştırılan nokta</h4><p id="lessonMisconceptionText"></p></div><section id="fractionLesson" class="fraction-lesson" hidden></section><div id="topicExercise" hidden></div>
+<nav class="lesson-nav" aria-label="Konu geçişleri"><button type="button" class="button ghost" id="previousLesson">‹ Önceki konu</button><button type="button" class="button light" id="studyDone" aria-pressed="false">Çalıştım</button><button type="button" class="button ghost" id="nextLesson">Sonraki konu ›</button><span class="lesson-status" id="studyStatus" role="status"></span></nav></article></div>
+<p id="topicEmpty" hidden role="status">Bu ders içinde eşleşen konu bulunamadı.</p>
+<footer class="course-sources"><a id="courseSource" target="_blank" rel="noopener noreferrer">Resmî programı ve başlıkları incele</a><a href="https://mebi.eba.gov.tr/" target="_blank" rel="noopener noreferrer">MEBİ’de çalış</a></footer></div>
+</section>
+<section class="board" id="gamesBoard" aria-label="Oyun alanı"><button id="playListen" type="button"></button>
+<div class="board-top"><div><h2 id="title">Kâğıt Köprü Testi</h2><p id="objective">İki köprüyü aynı koşulda dene. En çok yük taşıyanı seç.</p></div><span class="tag" id="category">Fen · Simülasyon</span></div>
+<div id="colorGame">
+<div class="color-area">
+<div class="color-sheet"><canvas id="colorCanvas" width="620" height="485" role="img" aria-label="Boyama resmi. Parçaları görsele dokunarak veya parça düğmelerini kullanarak boya."></canvas></div>
+<div class="tools-color"><div class="sketches" role="group" aria-label="Boyama sayfası"><button class="button light" type="button" data-sketch="bear" aria-pressed="true">Ayıcık</button><button class="button light" type="button" data-sketch="dino" aria-pressed="false">Minik Dino</button><button class="button light" type="button" data-sketch="rabbit" aria-pressed="false">Tavşan</button><button class="button light" type="button" data-sketch="owl" aria-pressed="false">Baykuş</button><button class="button light" type="button" data-sketch="fish" aria-pressed="false">Balık</button></div>
+<h3>Renk paleti</h3><div id="palette" class="palette" role="group" aria-label="Renk paleti"></div><div class="color-tools"><button class="button ghost" type="button" id="undoPaint" disabled>Geri al</button><button class="button ghost" type="button" id="savePaint">Resmi indir</button></div>
+<p id="paintStatus" role="status"></p><details class="parts-picker"><summary>Parçaları düğmeyle boya</summary><div id="partButtons" class="part-buttons"></div></details></div></div>
+<div class="control"><p class="caption">Bir renk seç, sonra boyamak istediğin parçaya dokun. Çalışman bu tarayıcıda saklanır.</p></div></div>
+<div id="labGame" hidden><div class="lab-area">
+<p id="labQuestion"></p>
+<div class="lab-scenarios" role="group" aria-label="Deney dosyası"><button class="button light" type="button" data-case="fair">Eşit destek aralığı</button><button class="button light" type="button" data-case="mixed">Değişen destek aralığı</button></div>
+<div class="lab-chart" id="labChart" aria-label="Köprülerin taşıdığı paketler"></div>
+<div class="lab-evidence" id="labEvidence"></div>
+<div class="lab-answer" role="group" aria-label="Deneyin sonucu"><button class="button light" type="button" data-conclusion="flat">Düz köprü daha çok taşıdı</button><button class="button light" type="button" data-conclusion="folded">Katlı köprü daha çok taşıdı</button><button class="button light" type="button" data-conclusion="unfair">Önce koşullar eşitlenmeli</button></div>
+<p class="mini-feedback" id="labFeedback" role="status"></p></div></div>
+<section id="plannerGame" hidden aria-label="Deney Masasıma">
+<div class="planner"><div id="labHead"><h2>Deney Masası</h2><p>Malzemelerini seç, bir tahmin yap ve sonucu kendi deneyinle keşfet.</p><svg viewBox="0 0 130 100" aria-hidden="true"><g stroke="white" stroke-width="4" fill="none" stroke-linejoin="round"><path d="M34 9h33m-26 0v31L15 82q-4 9 8 9h56q10 0 5-10L60 40V9"/><path fill="#48dfbe" stroke="none" d="M36 55Q46 47 65 57L81 86H19Z"/><path d="M90 27h29m-24 0v52a10 10 0 0 0 20 0V27"/><path stroke="#ffbd4a" stroke-width="13" d="M105 51v29"/></g><g fill="#ffe579"><circle cx="79" cy="23" r="6"/><circle cx="95" cy="9" r="4"/><circle cx="43" cy="75" r="6"/><circle cx="58" cy="66" r="3"/></g></svg></div>
+<nav id="labRoute" aria-label="Deney adımları"><button id="labMaterials">1 · Malzemeleri seç</button><button id="labList">2 · Deneyi keşfet</button><button id="labApply">3 · Uygula</button></nav><div class="labModes"><button id="byStock">Elimdekilerle ne yapabilirim?</button><button id="byGoal">Eksik malzeme yerine ne kullanabilirim?</button></div>
+<div class="planner-grid" id="labBench"><div><div id="pickGoal"><label for="experimentGoal">Deneyini seç</label><select id="experimentGoal"></select></div><div class="labBar"><button id="emptyBag">Seçimi temizle</button><button aria-live="polite" id="goResults"></button></div><fieldset><legend id="stockCount"></legend><div id="inventory"></div></fieldset><div id="bagStatus" role="status"></div></div>
+<div class="plans" id="experimentPlans" aria-live="polite"></div></div></div></section>
+<section id="pendulumGame" hidden aria-label="Sarkaç deney laboratuvarı">
+<div class="lab-intro"><div><span class="eyebrow">FEN BİLİMLERİ · ORTAOKUL</span><h3>Sarkaç Deneyi</h3><p>İp uzunluğu değişince üç tam salınımın süresi nasıl değişir?</p></div><span class="tag">Etkileşimli simülasyon</span></div>
+<div class="rig-grid">
+<div class="rig-visual"><div class="rig-label">BAŞLANGIÇ AÇISI · 12°</div><div class="ruler" aria-hidden="true"></div><div class="oscillator" id="oscillator" aria-hidden="true"><span class="cord"></span><span class="bob"></span></div><div class="rig-readout"><span id="swingTime">0,00 sn</span><span id="swingCount">0 / 3 salınım</span></div></div>
+<div class="rig-controls"><h3>Deney ayarları</h3><div class="rig-options"><label for="cordLength">İp uzunluğu<select id="cordLength"><option value="25">25 cm</option><option value="50" selected>50 cm</option><option value="75">75 cm</option></select></label><label for="bobMass">Kütle<select id="bobMass"><option value="50">50 g</option><option value="100">100 g</option></select></label></div>
+
+<div class="swingActions"><button class="button action" type="button" id="launchTrial">Başlat</button><button type="button" class="button light" id="resetSwing">Sıfırla</button></div>
+<p id="rigHint" role="status">Üç tam salınımın süresi otomatik kaydedilir.</p>
+<details><summary>Tahmin yap (isteğe bağlı)</summary><div class="button-stack" role="group" aria-label="Hipotez"><button type="button" class="button light" data-hypothesis="longer">Uzun ip daha yavaş salınır</button><button type="button" class="button light" data-hypothesis="shorter">Kısa ip daha yavaş salınır</button><button type="button" class="button light" data-hypothesis="same">Süre aynı kalır</button></div>
+</details></div></div>
+<div class="lab-records"><div class="records-head"><h3>Deney defteri</h3><button type="button" class="button ghost" id="newTrialSet">Defteri temizle</button></div>
+<table><thead><tr><th scope="col">İp</th><th scope="col">Kütle</th><th scope="col">3 salınım</th><th scope="col">1 salınım</th></tr></thead><tbody id="trialRows"></tbody></table>
+<p id="trialNote" class="mini-feedback" role="status">Karşılaştırma için kütleyi sabit tut ve iki farklı ip uzunluğu dene.</p>
+<div id="trialConclusion" hidden><h3>3 · Sonucunu açıkla</h3><div class="lab-answer"><button class="button light" type="button" data-trial-conclusion="longer">İp uzadıkça süre arttı</button><button class="button light" type="button" data-trial-conclusion="shorter">İp uzadıkça süre azaldı</button><button class="button light" type="button" data-trial-conclusion="same">İp uzunluğu süreyi değiştirmedi</button></div></div>
+<p class="caption">Bu ideal model hava direncini ve sürtünmeyi hesaba katmaz. Süreler simülasyona aittir.</p></div></section>
+<div id="bridgeGame">
+<div class="stage">
+<div aria-hidden="true" class="sky-spark">✧ · ✧</div><div aria-hidden="true" class="sun"></div><div aria-hidden="true" class="cloud"></div><div aria-hidden="true" class="cloud right"></div><div aria-hidden="true" class="hill"></div><div aria-hidden="true" class="hill right"></div><div aria-hidden="true" class="water"></div><div aria-hidden="true" class="ground left"></div><div aria-hidden="true" class="ground right"></div><div aria-hidden="true" class="garden">🌷🌻</div><div aria-hidden="true" id="stands" class="stands"></div><div aria-hidden="true" id="deck" class="deck"></div><div aria-hidden="true" id="loads" class="loads"></div><div class="seed-cart" id="cart" aria-hidden="true" hidden><span>🌱</span></div><span aria-hidden="true" id="sparkles" class="sparkles" hidden>✦</span><div class="scene-status" role="status"><span id="sceneText">Bir kâğıt köprü seç.</span></div>
+</div>
+<div class="control">
+<div class="control-row"><button class="button light" type="button" data-paper="flat" aria-pressed="false">Düz kâğıdı kur</button><button class="button light" type="button" data-paper="folded" aria-pressed="false">Akordeon köprüyü kur</button><button type="button" class="button ghost" id="gapToggle" aria-pressed="false">Destek aralığı kısa</button></div>
+<div class="control-row"><button class="button sunny" type="button" id="addLoad" disabled>📦 Bir paket yükle</button><button class="button" type="button" id="deliver" hidden>Tohumları bahçeye taşı</button><button class="button ghost reset" type="button" id="resetBridge">Yeniden başlat</button></div>
+<div class="results" id="results" aria-live="polite"></div><p class="caption game-note" id="bridgeNote" role="status"></p>
+</div>
+</div>
+<div id="wordsGame" hidden>
+<div class="mini-stage"><p class="tag" id="wordType">Eş anlam</p><div class="word-sign" id="wordSign"></div><p class="mini-feedback" id="wordStatus" role="status"></p></div>
+<div class="control"><div class="control-row" id="wordChoices"></div><p class="caption">Bir sözcük seç veya yazıp Pofik’e gönder.</p></div>
+</div>
+<div id="patternGame" hidden>
+<div class="mini-stage"><h3>Bahçe yolunu desenle tamamla</h3><span class="tag" id="patternRound"></span><div id="patternRow"></div><p class="mini-feedback" id="patternStatus" role="status"></p></div>
+<div class="control"><div class="control-row"><button class="button sunny" data-plant="flower" type="button">🌼 Çiçek dik</button><button class="button light" data-plant="leaf" type="button">🍃 Yaprak koy</button><button class="button light" data-plant="seed" type="button">🌱 Tohum koy</button><button class="button action" id="patternNext" type="button" hidden>Sonraki desen</button></div></div>
+</div>
+<div id="mathGame" hidden>
+<div class="mini-stage lesson-stage"><h3>İki tarlayı eşit boya</h3><div class="row-math" role="group" aria-label="Kesir sorusu"><button class="button light" type="button" data-fraction="basic" aria-pressed="true">1/2 ve dördüncü parçalar</button><button class="button light" type="button" data-fraction="expert" aria-pressed="false">3/4 ve sekizinci parçalar</button></div>
+<div class="fraction-row"><span id="givenFraction">1/2</span><div id="givenPlots" class="plots two" aria-label="İki parçadan biri boyalı"><span class="filled"></span><span></span></div></div>
+<div class="fraction-row"><span id="fractionLabel">0/4</span><div class="plots four" aria-label="Dört eş parçalı tarla"><button type="button" data-plot="1" aria-label="Birinci parça" aria-pressed="false"></button><button type="button" data-plot="2" aria-label="İkinci parça" aria-pressed="false"></button><button type="button" data-plot="3" aria-label="Üçüncü parça" aria-pressed="false"></button><button type="button" data-plot="4" aria-label="Dördüncü parça" aria-pressed="false"></button></div></div>
+<p class="mini-feedback" id="mathStatus" role="status">Alttaki tarlanın parçalarına dokunarak boya.</p></div>
+<div class="control"><div class="control-row"><button class="button" type="button" id="checkMath">Alanları karşılaştır</button><button class="button ghost" type="button" id="resetMath">Boyayı temizle</button></div></div>
+</div>
+<div id="natureGame" hidden>
+<div class="mini-stage lesson-stage"><h3>Tohumun hikâyesini sırala</h3>
+<div class="nature-bed" id="natureRow" aria-live="polite"></div><p class="mini-feedback" id="natureStatus" role="status">İlk hangi aşama gelir?</p></div>
+<div class="control"><div class="control-row"><button class="button light" type="button" data-growth="leaf">İlk yapraklar</button><button class="button light" type="button" data-growth="seed">Tohum</button><button class="button light" type="button" data-growth="root">Kök görünür</button><button class="button ghost" type="button" id="resetNature">Baştan başla</button></div></div>
+</div>
+<div class="control"><div class="control-row"><button class="button action" type="button" id="downloadPdf">PDF indir</button><button class="button ghost" type="button" id="printCard">Yazdır</button><span id="boardNote" class="caption">Modeldeki yük değerleri örnektir. Fiziksel deneyi kâğıt kartla yapabilirsin.</span></div></div>
+</section>
+<div class="right-rail"><button id="resumeGarden" hidden><strong>Kaldığım yerden devam et</strong><span id="resumeName"></span><b>Devam et →</b></button><section class="daily-panel" aria-labelledby="dailyTitle">
+<div class="daily-top"><div><h2 id="dailyTitle">Bugünkü görevler</h2><p id="dailyMeta"></p></div></div><div class="daily-grid" id="dailyTasks"></div>
+</section>
+<aside class="companion" aria-labelledby="chatTitle">
+<div class="chat-top pofik-head"><span class="avatar mascot" aria-hidden="true"><span class="ear left"></span><span class="ear right"></span><span class="face"><span class="eyes"></span><span class="nose"></span><span class="cheeks"></span><span class="mouth"></span></span><span class="pofik-paw"></span></span><div><h2 id="chatTitle">Pofik</h2><p id="chatState" role="status">Bahçe arkadaşın</p></div><button id="closePof" aria-label="Sohbeti kapat">×</button><button id="toggleChat" class="button ghost" type="button" aria-expanded="true" aria-controls="chatBody">Gizle</button></div><div id="chatBody" class="chat-body">
+<div class="chat-intro" id="chatIntro"><p id="chatOpening"></p><button class="button secondary-model" id="enableModel" type="button">Sohbeti etkinleştir</button></div>
+<div id="chatSound"><label><input type="checkbox" id="chatAuto"> Otomatik oku</label><div><button type="button" hidden id="chatStop">■ Durdur</button></div><small id="chatVoiceNote" role="status"></small></div><div class="messages" id="messages" role="log" aria-live="polite" aria-label="Pofik ile sohbet"></div>
+<div class="chat-bottom">
+<div class="quick"><button class="chip" type="button" data-question="İpucu ver">İpucu ver</button><button class="chip" type="button" data-question="Neden böyle oldu?">Neden?</button><button class="chip" type="button" data-question="Evde nasıl denerim?">Evde dene</button></div>
+<form class="chat-form" id="chatForm"><label for="chatInput" class="sr">Pofik’e mesaj yaz</label><input id="chatInput" type="text" maxlength="240" required placeholder="Pofik’e mesaj yaz…"><button type="submit" class="button">Gönder</button></form>
+<p class="model-note">Sohbet, etkinleştirdiğin dil modelinden yanıt alır.</p>
+</div></div>
+</aside></div>
+</main><button id="floatCat" aria-controls="pofikWindow" aria-label="Pofik ile konuş">Pofik</button>
+</div>
+<article id="paperCard" class="print-only"></article>
+<dialog id="bioBox" aria-labelledby="bioTitle">
+<div class="bioHead"><h2 id="bioTitle"></h2><button id="bioClose">Kapat ×</button></div>
+<video id="bioVideo" controls playsinline aria-describedby="bioCaption"></video>
+<p id="bioCaption" aria-live="polite"></p>
+<div id="bioTabs" aria-label="Sahneler"></div>
+<div class="bioHead"><label><input type="checkbox" id="bioVoice" checked> POFİK anlatsın</label><small>Görüntüler konuyu açıklayan birer modeldir.</small></div>
+<section id="bioQuiz" hidden><strong id="bioQuestion"></strong><div id="bioOptions"></div><div role="status" id="bioAnswer"></div></section>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>
